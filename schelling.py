@@ -46,14 +46,15 @@ plt.grid(alpha=0.3)
 plt.savefig("grafica2_ticks.png", dpi=150)
 plt.show()
 
-# ---------------- RESPUESTAS ----------------
-# 1) Con umbral 30%: la similitud real promedio es ~XX% (completa con tu tabla).
-#    Difiere tanto de la tolerancia individual porque es un efecto emergente: cada
-#    vez que un agente insatisfecho se muda, deja a los que se quedan en un vecindario
-#    un poco más homogéneo y refuerza el grupo al que llega. Ese ajuste se acumula
-#    (retroalimentación positiva) y produce segregación macroscópica mucho mayor
-#    que la preferencia micro de cada agente.
-# 2) El sistema colapsa a partir de umbral ~XX% (míralo en la gráfica 2: donde los
-#    ticks se disparan o llegan a 500). Con solo 20% de celdas vacías y una
-#    exigencia muy alta, casi nadie encuentra un lugar que lo satisfaga y las
-#    mudanzas continúan sin llegar al equilibrio.
+#respuestas
+
+# 1) Con un umbral del 30%, la similitud real alcanza aproximadamente
+# el 73.5%. Esto ocurre porque las mudanzas generan un efecto acumulativo:
+# los agentes se trasladan a zonas donde encuentran más vecinos similares,
+# aumentando progresivamente la segregación.
+
+# 2) Con un umbral del 80% el sistema no logra converger.
+# Las 30 simulaciones alcanzaron el límite de 500 ticks sin estabilizarse.
+# Debido a la poca disponibilidad de espacios y a las altas exigencias
+# de similitud, los agentes continúan mudándose y la similitud real
+# disminuye hasta aproximadamente el 60.9%.
