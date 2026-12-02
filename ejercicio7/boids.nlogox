@@ -75,9 +75,9 @@ to-report vecinos_promedio
 end]]></code>
   <widgets>
     <view x="368" wrappingAllowedX="true" y="10" frameRate="30.0" minPycor="-25" height="514" showTickCounter="true" patchSize="10.0" fontSize="10" wrappingAllowedY="true" width="514" tickCounterLabel="ticks" maxPycor="25" updateMode="0" maxPxcor="25" minPxcor="-25"></view>
-    <slider x="35" step="0.1" y="70" max="3" width="250" display="peso_separacion" height="50" min="0" direction="Horizontal" default="1.5" variable="peso_separacion"></slider>
-    <slider x="35" step="0.1" y="130" max="3" width="250" display="peso_alineacion" height="50" min="0" direction="Horizontal" default="1.0" variable="peso_alineacion"></slider>
-    <slider x="35" step="0.1" y="200" max="3" width="250" display="peso_cohesion" height="50" min="0" direction="Horizontal" default="1.0" variable="peso_cohesion"></slider>
+    <slider x="35" step="0.1" y="70" max="3" width="250" display="peso_separacion" height="50" min="0" direction="Horizontal" default="3.0" variable="peso_separacion"></slider>
+    <slider x="35" step="0.1" y="130" max="3" width="250" display="peso_alineacion" height="50" min="0" direction="Horizontal" default="0.0" variable="peso_alineacion"></slider>
+    <slider x="35" step="0.1" y="200" max="3" width="250" display="peso_cohesion" height="50" min="0" direction="Horizontal" default="3.0" variable="peso_cohesion"></slider>
     <button x="45" y="270" height="40" disableUntilTicks="false" forever="false" kind="Observer" width="55">setup</button>
     <button x="200" y="275" height="40" disableUntilTicks="false" forever="true" kind="Observer" width="55">go</button>
     <monitor x="35" precision="17" y="355" height="60" fontSize="11" width="100">polarizacion</monitor>
